@@ -180,12 +180,16 @@
       <!-- 가짜 API 안내 -->
       <div class="section">
         <h2>📦 제공되는 가짜 API 함수</h2>
-        <p>아래 함수들은 script.js에 이미 완성되어 있습니다. 실습에서 자유롭게 사용하세요.</p>
+        <p>
+          아래 함수들은 script.js에 이미 완성되어 있습니다. 실습에서 자유롭게
+          사용하세요.
+        </p>
         <div class="helper-box">
-          <code>fetchUser(userId)</code> → 1초 후 사용자 객체 반환 (userId가 0 이하면 실패)<br>
-          <code>fetchOrders(userId)</code> → 1초 후 주문 배열 반환<br>
-          <code>fetchOrderDetail(orderId)</code> → 0.5초 후 주문 상세 반환<br>
-          <br>
+          <code>fetchUser(userId)</code> → 1초 후 사용자 객체 반환 (userId가 0
+          이하면 실패)<br />
+          <code>fetchOrders(userId)</code> → 1초 후 주문 배열 반환<br />
+          <code>fetchOrderDetail(orderId)</code> → 0.5초 후 주문 상세 반환<br />
+          <br />
           모두 <strong>Promise</strong>를 반환합니다.
         </div>
       </div>
@@ -264,26 +268,20 @@
         <h2>섹션 7: Promise.all 병렬 실행</h2>
         <p>여러 비동기 작업을 동시에 실행하여 시간을 절약합니다.</p>
         <div class="card-grid" id="card-grid">
-          <div class="user-card" id="card-1"><span class="placeholder">사용자 1</span></div>
-          <div class="user-card" id="card-2"><span class="placeholder">사용자 2</span></div>
-          <div class="user-card" id="card-3"><span class="placeholder">사용자 3</span></div>
+          <div class="user-card" id="card-1">
+            <span class="placeholder">사용자 1</span>
+          </div>
+          <div class="user-card" id="card-2">
+            <span class="placeholder">사용자 2</span>
+          </div>
+          <div class="user-card" id="card-3">
+            <span class="placeholder">사용자 3</span>
+          </div>
         </div>
         <div class="log-area" id="log7">결과가 여기에 표시됩니다.</div>
         <div class="btn-group">
           <button onclick="test7()">테스트 7: 3명 동시 조회</button>
           <button onclick="resetCards()">리셋</button>
-        </div>
-      </div>
-
-      <!-- 섹션 8: 종합 실습 -->
-      <div class="section">
-        <h2>섹션 8: 종합 실습 - 대시보드 로딩</h2>
-        <p>async/await, try/catch, Promise.all을 조합하여 대시보드 데이터를 로딩합니다.</p>
-        <div class="loading-spinner" id="loading8">⏳ 대시보드 로딩 중...</div>
-        <div class="log-area" id="log8">대시보드 결과가 여기에 표시됩니다.</div>
-        <div class="btn-group">
-          <button onclick="test8()">테스트 8: 대시보드 로딩</button>
-          <button onclick="clearLog('log8')">로그 초기화</button>
         </div>
       </div>
     </div>
